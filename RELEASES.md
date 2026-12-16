@@ -39,3 +39,31 @@
   - sam: Test mode only: every payment call goes to the test payment system, never live money.
   - sam: Put an idempotency key on every money call (refund, credit, exchange, replacement, label), so a retry never pays twice.
   - sam: Approvals go to #refund-approvals. The team chat tools take the channel name without the #: refund-approvals.
+
+## 1.1.0
+
+- version: 1.1.0
+- issue: #2
+- run_id: 01a28023-7e3a-746c-b82f-9a4417c78d60
+- commit_sha: PENDING_COMMIT_SHA
+- requirements:
+  - The day of delivery is day 0, so day 30 is inside a 30-day window and day 31 is outside
+  - Return window days: 30
+  - Extended refund window days: 45
+  - Store credit from day: 31
+  - Store credit through day: 60
+  - Approval above: 150.0
+  - Label fee: 8.0
+  - Store credit bonus percent: 10.0
+  - Incomplete-return deduction percent: 15.0
+  - Store credit is offered: True
+  - Gifts are store credit only: True
+  - Defects are covered outside the return window: True
+  - Defect coverage days: 365
+  - Defects get a replacement first: True
+  - Label is free when the store is at fault: True
+  - Original shipping is refunded when the store is at fault: True
+  - Ask for an order number when the order cannot be identified: True
+  - Hand off above this many recent returns: 3
+  - Kit parts are prorated by list price: True
+  - Holiday window: deliveries from 11/15 to 12/31 get 45 days for a full refund.

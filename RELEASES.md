@@ -45,7 +45,7 @@
 - version: 1.1.0
 - issue: #2
 - run_id: 01a28023-7e3a-746c-b82f-9a4417c78d60
-- commit_sha: PENDING_COMMIT_SHA
+- commit_sha: b76e25865c12504065147c8e55023c880bb08267
 - requirements:
   - The day of delivery is day 0, so day 30 is inside a 30-day window and day 31 is outside
   - Return window days: 30
